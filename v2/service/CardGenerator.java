@@ -16,9 +16,9 @@ public class CardGenerator {
     public String generateCard(Achievement a, String inconPath) {
         String bg1, bg2, accent1, accent2;
         switch (a.getType().toLowerCase()) {
-            case "gold" -> { bg1 = bg2 = "#FFD700"; accent1 = accent2 = "#B8860B"; }
-            case "silver" -> { bg1 = bg2 = "#C0C0C0"; accent1 = accent2 = "#6E7F80"; }
-            case "bronze" -> { bg1 = bg2 = "#CD7F32"; accent1 = accent2 = "#8B4513"; }
+            case "gold" -> { bg1 = bg2 = "#B8860B"; accent1 = accent2 = "#FFD700"; }
+            case "silver" -> { bg1 = bg2 = "#6E7F80"; accent1 = accent2 = "#C0C0C0"; }
+            case "bronze" -> { bg1 = bg2 = "#8B4513"; accent1 = accent2 = "#CD7F32"; }
             default -> { bg1="#0F172A"; bg2="#111827"; accent1="#22C55E"; accent2="#16A34A";}
         }
 
