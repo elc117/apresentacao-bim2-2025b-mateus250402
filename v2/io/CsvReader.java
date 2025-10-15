@@ -14,9 +14,9 @@ public class CsvReader {
             String line;
             while ((line = br.readLine()) != null) {
                 if (line.isBlank() || line.startsWith("Nome")) continue;
-                String[] parts = line.split(",", 3);
-                if (parts.length < 3) continue;
-                list.add(new Achievement(parts[0].trim(), parts[1].trim(), parts[2].trim()));
+                String[] parts = line.split(",", 4);
+                if (parts.length < 4) continue;
+                list.add(new Achievement(parts[0].trim(), parts[1].trim(), parts[2].trim(), parts[3].trim()));
             }
         }
         return list;

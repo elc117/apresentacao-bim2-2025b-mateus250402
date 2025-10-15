@@ -24,6 +24,10 @@ public class SvgTemplate {
         };
     }
 
+    public static SvgTemplate createCustom(String bg1, String bg2, String accent1, String accent2) {
+        return new SvgTemplate(bg1, bg2, accent1, accent2);
+    }
+
     public String render(String title1, String title2, String name, String reason, String iconFilePath) {
         String iconTag = "";
         if (iconFilePath != null && !iconFilePath.isBlank()) {
